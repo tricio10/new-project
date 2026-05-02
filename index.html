@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boutique WhatsApp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#/">
+        <span class="brand-mark">BW</span>
+        <span>
+          <strong id="brandName">Boutique WhatsApp</strong>
+          <small id="brandTagline">Commandes simples et rapides</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#/">Boutique</a>
+        <a href="#/cart">Panier <span id="cartCount" class="badge">0</span></a>
+        <a href="#/admin">Commercant</a>
+        <span id="cloudStatus" class="cloud-status">Local</span>
+      </nav>
+    </header>
+
+    <main id="app" class="app-shell"></main>
+
+    <template id="productCardTemplate">
+      <article class="product-card">
+        <button class="product-media" type="button"></button>
+        <div class="product-content">
+          <div class="product-topline">
+            <span class="pill category-pill"></span>
+            <span class="stock-label"></span>
+          </div>
+          <button class="link-title product-title" type="button"></button>
+          <p class="product-description"></p>
+          <div class="product-footer">
+            <strong class="product-price"></strong>
+            <button class="primary-button add-button" type="button">Ajouter</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
